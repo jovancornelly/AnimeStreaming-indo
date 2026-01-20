@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logout - AnimeStream</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="logout-page">
+    <div class="logout-container">
+        <div class="logo">
+            <i class="fas fa-play-circle"></i>
+            <h1>AnimeStream</h1>
+        </div>
+        
+        <div class="logout-box">
+            <div class="icon">
+                <i class="fas fa-sign-out-alt"></i>
+            </div>
+            
+            <h2>Berhasil Logout</h2>
+            <p>Anda telah keluar dari akun AnimeStream. Terima kasih telah menonton!</p>
+            
+            <div class="logout-info">
+                <p><i class="fas fa-clock"></i> Sesi berakhir: <span id="logoutTime"></span></p>
+                <p><i class="fas fa-user-clock"></i> Durasi login: 2 jam 15 menit</p>
+            </div>
+            
+            <div class="logout-actions">
+                <a href="index.html" class="btn-login-again">
+                    <i class="fas fa-sign-in-alt"></i> Login Kembali
+                </a>
+                <a href="#" class="btn-home">
+                    <i class="fas fa-home"></i> Kembali ke Homepage
+                </a>
+            </div>
+            
+            <div class="feedback">
+                <p>Bagaimana pengalaman streaming Anda?</p>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <p>&copy; 2024 AnimeStream. Semua hak cipta dilindungi undang-undang.</p>
+            <p>Demo website streaming anime untuk GitHub Pages</p>
+        </footer>
+    </div>
+    
+    <script>
+        // Set waktu logout
+        document.getElementById('logoutTime').textContent = 
+            new Date().toLocaleTimeString('id-ID');
+    </script>
+</body>
+</html>

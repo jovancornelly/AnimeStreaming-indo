@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - AnimeStream</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dashboard-page">
+    <!-- Sidebar -->
+    <nav class="sidebar">
+        <div class="logo">
+            <i class="fas fa-play-circle"></i>
+            <h2>AnimeStream</h2>
+        </div>
+        
+        <div class="user-info">
+            <img src="https://ui-avatars.com/api/?name=User+Anime&background=random" alt="User">
+            <h3 id="usernameDisplay">User</h3>
+            <p>Premium Member</p>
+        </div>
+        
+        <ul class="nav-menu">
+            <li class="active"><a href="#"><i class="fas fa-home"></i> Beranda</a></li>
+            <li><a href="#"><i class="fas fa-fire"></i> Trending</a></li>
+            <li><a href="#"><i class="fas fa-tv"></i> Ongoing</a></li>
+            <li><a href="#"><i class="fas fa-star"></i> Favorit</a></li>
+            <li><a href="#"><i class="fas fa-history"></i> History</a></li>
+            <li><a href="#"><i class="fas fa-cog"></i> Pengaturan</a></li>
+            <li><a href="logout.html"><i class="fas fa-sign-out-alt"></i> Logout</a></li>
+        </ul>
+    </nav>
+    
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Header -->
+        <header class="header">
+            <div class="search-bar">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Cari anime...">
+            </div>
+            <div class="header-actions">
+                <button class="btn-notification">
+                    <i class="fas fa-bell"></i>
+                    <span class="badge">3</span>
+                </button>
+                <button class="btn-premium">
+                    <i class="fas fa-crown"></i> Upgrade Premium
+                </button>
+            </div>
+        </header>
+        
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Solo Leveling</h1>
+                <p>Setelah bangkit dari kuburan, Sung Jin-Woo menjadi salah satu hunter terkuat. Ikuti perjalanannya dalam dunia gate dan monster.</p>
+                <div class="hero-buttons">
+                    <button class="btn-play">
+                        <i class="fas fa-play"></i> Tonton Sekarang
+                    </button>
+                    <button class="btn-info">
+                        <i class="fas fa-info-circle"></i> Detail Info
+                    </button>
+                </div>
+                <div class="episode-info">
+                    <span><i class="fas fa-tv"></i> Episode 12</span>
+                    <span><i class="fas fa-star"></i> 9.1/10</span>
+                    <span><i class="fas fa-calendar"></i> 2024</span>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Anime List -->
+        <section class="anime-section">
+            <h2><i class="fas fa-fire"></i> Trending Now</h2>
+            <div class="anime-grid">
+                <!-- Anime Card 1 -->
+                <div class="anime-card" onclick="playAnime('One Piece')">
+                    <div class="card-thumbnail">
+                        <img src="https://via.placeholder.com/300x400/FF6B6B/FFFFFF?text=One+Piece" alt="One Piece">
+                        <span class="episode">EP 1092</span>
+                        <span class="rating"><i class="fas fa-star"></i> 8.9</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>One Piece</h3>
+                        <p>Action, Adventure</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-play-circle"></i> Ongoing</span>
+                            <span><i class="far fa-clock"></i> 24m</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Anime Card 2 -->
+                <div class="anime-card" onclick="playAnime('Jujutsu Kaisen')">
+                    <div class="card-thumbnail">
+                        <img src="https://via.placeholder.com/300x400/4ECDC4/FFFFFF?text=Jujutsu+Kaisen" alt="Jujutsu Kaisen">
+                        <span class="episode">EP 24</span>
+                        <span class="rating"><i class="fas fa-star"></i> 9.0</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Jujutsu Kaisen</h3>
+                        <p>Action, Supernatural</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-play-circle"></i> Season 2</span>
+                            <span><i class="far fa-clock"></i> 23m</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Anime Card 3 -->
+                <div class="anime-card" onclick="playAnime('Demon Slayer')">
+                    <div class="card-thumbnail">
+                        <img src="https://via.placeholder.com/300x400/FFE66D/000000?text=Demon+Slayer" alt="Demon Slayer">
+                        <span class="episode">EP 11</span>
+                        <span class="rating"><i class="fas fa-star"></i> 8.8</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Demon Slayer</h3>
+                        <p>Action, Fantasy</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-play-circle"></i> Hashira Training</span>
+                            <span><i class="far fa-clock"></i> 22m</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Anime Card 4 -->
+                <div class="anime-card" onclick="playAnime('Attack on Titan')">
+                    <div class="card-thumbnail">
+                        <img src="https://via.placeholder.com/300x400/95E1D3/000000?text=Attack+on+Titan" alt="Attack on Titan">
+                        <span class="episode">EP 88</span>
+                        <span class="rating"><i class="fas fa-star"></i> 9.3</span>
+                    </div>
+                    <div class="card-info">
+                        <h3>Attack on Titan</h3>
+                        <p>Action, Drama</p>
+                        <div class="card-meta">
+                            <span><i class="fas fa-check-circle"></i> Completed</span>
+                            <span><i class="far fa-clock"></i> 25m</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Ongoing Anime -->
+        <section class="anime-section">
+            <h2><i class="fas fa-tv"></i> Ongoing This Week</h2>
+            <div class="ongoing-list">
+                <div class="ongoing-item">
+                    <span class="day">Senin</span>
+                    <span class="title">My Hero Academia</span>
+                    <span class="time">20:00 WIB</span>
+                </div>
+                <div class="ongoing-item">
+                    <span class="day">Selasa</span>
+                    <span class="title">Solo Leveling</span>
+                    <span class="time">19:30 WIB</span>
+                </div>
+                <div class="ongoing-item">
+                    <span class="day">Rabu</span>
+                    <span class="title">Jujutsu Kaisen</span>
+                    <span class="time">21:00 WIB</span>
+                </div>
+                <div class="ongoing-item">
+                    <span class="day">Kamis</span>
+                    <span class="title">One Piece</span>
+                    <span class="time">18:30 WIB</span>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Video Player Modal -->
+        <div id="videoModal" class="modal">
+            <div class="modal-content">
+                <span class="close" onclick="closeModal()">&times;</span>
+                <h2 id="modalTitle">Playing: Solo Leveling</h2>
+                <div class="video-placeholder">
+                    <i class="fas fa-play-circle"></i>
+                    <p>Video player akan muncul di sini</p>
+                    <p class="demo-note">Note: Ini hanya demo. Untuk streaming sebenarnya butuh backend server.</p>
+                </div>
+                <div class="video-controls">
+                    <button class="btn-control"><i class="fas fa-backward"></i></button>
+                    <button class="btn-control"><i class="fas fa-play"></i></button>
+                    <button class="btn-control"><i class="fas fa-forward"></i></button>
+                    <button class="btn-control"><i class="fas fa-volume-up"></i></button>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <script src="script.js"></script>
+</body>
+</html>
